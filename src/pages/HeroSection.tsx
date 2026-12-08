@@ -26,7 +26,7 @@ function HeroSection() {
           </h1>
           <ul className="text-3xl list-none flex flex-col gap-5 lg:gap-1 mt-2">
             <li className="w-fit"><code>:~#</code> <span className="relative">Computer Science Teacher<TextPill className="-right-10">My lovely job</TextPill></span></li>
-            <li className="w-fit"><code>:~#</code> <span className="relative">Software Developer<TextPill className="-right-14">My strong passion</TextPill></span></li>
+            <li className="w-fit"><code>:~#</code> <span className="relative">CS & Software Development<TextPill className="-right-14">My strong passion</TextPill></span></li>
             <li className="w-fit"><code>:~#</code> <span className="relative">S.O.T.A.<TextPill className="-right-32">IDK I needed a third item</TextPill></span> fan</li>
           </ul>
           <div className="text-xl lg:text-2xl text-[--secondary-color] pb-10 mt-10">
