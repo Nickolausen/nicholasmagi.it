@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 
-import InitialScreen from './pages/InitialScreen'
+import HeroSection from './pages/HeroSection'
 import Education from './pages/Education'
 import Projects from './pages/Projects'
 import ContactMe from './pages/ContactMe'
@@ -13,7 +13,7 @@ function App() {
       <Routes>
         <Route index path='/' element={
           <DefaultLayout>
-              <InitialScreen/>
+              <HeroSection/>
               <Education/>
               <Projects/>
               <ContactMe/>

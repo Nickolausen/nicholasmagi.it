@@ -32,6 +32,7 @@
     --secondary-color-opaque: rgba(161, 161, 161, .3);
     --accent-color: rgb(209, 0, 0);
     --accent-color-darker: rgb(148, 6, 6);
+    --filter-img: invert(1);
 }
 
 [data-theme="light"] {
@@ -45,11 +46,16 @@
     --accent-color: rgb(209, 0, 0);
     --accent-color-opaque: rgba(209, 0, 0, .5);
     --accent-color-darker: rgb(148, 6, 6);
+    --filter-img: invert(0);
 }
 
 :root {
     --main-font-family: "PT-Sans";
     --secondary-font-family: "RubikDoodleShadow";
+}
+
+* {
+    color: var(--primary-color);
 }
 
 .first-letter {
@@ -91,7 +97,11 @@ progress::-webkit-progress-value {
 
 .accent-clr,
 h1,
-h2 {
+h2,
+h3,
+h4,
+h5,
+h6 {
     color: var(--accent-color);
 }
 

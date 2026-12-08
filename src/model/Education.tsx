@@ -1,6 +1,3 @@
-/**
- * DD
- */
 export type EducationTitle = {
     start_year: number,
     end_year: number,
@@ -12,7 +9,7 @@ export type EducationTitle = {
 }
 
 interface Skill {
-    name: String,
+    name: string,
     expertise: ExpertiseLevel
 }
 

@@ -1,0 +1,5 @@
+.mediumIcon {
+    color: var(--accent-color);
+    width: 128px;
+    filter: var(--filter-img)
+}
