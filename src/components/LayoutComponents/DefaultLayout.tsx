@@ -1,5 +1,4 @@
 import Footer from "./Footer";
-import FullHeightSection from "./FullHeightSection";
 import Navbar from "./Navbar";
 
 type Props = {
