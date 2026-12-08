@@ -1,6 +1,14 @@
 // import profile_picture from '../assets/media/profile.jpg'
 import Button from "../components/Button";
 import FullHeightSection from "../components/LayoutComponents/FullHeightSection";
+import { twJoin } from "tailwind-merge";
+
+function TextPill(props: React.PropsWithChildren<React.ComponentProps<"span">>) {
+  const { className, children, ...otherProps} = props
+  return <span className={twJoin(className, "w-max rounded-lg -rotate-6 absolute text-xs bg-[--accent-color] text-white px-2 p-1 -bottom-2")} {...otherProps}>
+    {children}
+  </span>
+}
 
 function HeroSection() {
   const isCVLoaded = true;
@@ -16,12 +24,12 @@ function HeroSection() {
             <small className="text-4xl">&lt;&gt;</small><span className="first-letter">N</span>icholas<br/>
             <span className="first-letter">M</span>agi<small className="text-4xl">&lt;/&gt;</small>
           </h1>
-          <p className="text-4xl">
-            &gt; Computer Science Teacher <br/>
-            &gt; Software Developer <br/>
-            &gt; #S.O.T.A. fan 
-          </p>
-          <div className="text-xl lg:text-2xl text-[--secondary-color] pb-10">
+          <ul className="text-3xl list-none flex flex-col gap-5 lg:gap-1 mt-2">
+            <li className="w-fit"><code>:~#</code> <span className="relative">Computer Science Teacher<TextPill className="-right-10">My lovely job</TextPill></span></li>
+            <li className="w-fit"><code>:~#</code> <span className="relative">Software Developer<TextPill className="-right-14">My strong passion</TextPill></span></li>
+            <li className="w-fit"><code>:~#</code> <span className="relative">S.O.T.A.<TextPill className="-right-32">IDK I needed a third item</TextPill></span> fan</li>
+          </ul>
+          <div className="text-xl lg:text-2xl text-[--secondary-color] pb-10 mt-10">
             Computer Science Undergraduate @ University of Bologna, IT
           </div>
           <div
@@ -58,7 +66,7 @@ function HeroSection() {
         <div className="order-first pb-10 xl:pb-0 xl:order-last xl:pt-0 h-full flex flex-col justify-end xl:justify-center">    
           <figure className="relative">
             <img
-              className="mx-auto max-w-64 xl:w-full rounded-lg shadow-2xl"
+              className="mx-auto max-w-64 xl:w-full rounded-lg shadow-2xl "
               src="https://github.com/nickolausen.png"
               alt="Profile Picture"
             />
