@@ -74,10 +74,11 @@ nav, footer, input {
 }
 
 html,
-body {
-    height: 100%;
+body, .fullHeight {
+    min-height: 100dvh !important;
     scroll-behavior: smooth;
 }
+
 
 progress::-moz-progress-bar {
     background-color: var(--accent-color) !important;

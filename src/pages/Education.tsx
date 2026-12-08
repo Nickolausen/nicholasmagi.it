@@ -1,4 +1,5 @@
 import EducationCard from "../components/EducationCard";
+import FullHeightSection from "../components/LayoutComponents/FullHeightSection";
 import FromMySelfIco from "../components/icons/FromMySelfIco";
 import FromSchoolIco from "../components/icons/FromSchoolIco";
 import {
@@ -11,7 +12,7 @@ import styles from "./Education.module.css";
 
 function Education() {
   return (
-    <section id="education" className="pt-20">
+    <FullHeightSection id="education" className="pt-20">
       <h2 className="text-5xl font-bold uppercase">Education</h2>
       <div className="flex flex-col justify-center content-center pt-10 text-primary">
         {educationHistory.map((ed, idx) => {
@@ -242,7 +243,7 @@ function Education() {
           </table>
         </div>
       </div>
-    </section>
+    </FullHeightSection>
   );
 }
 

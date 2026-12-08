@@ -2,6 +2,7 @@ import { ReactNode, useEffect, useState } from "react"
 import GHRepoCard from "../components/GHRepoCard"
 import { GHRepoDetails, ProjectDetails } from "../model/ProjectDetails"
 import ProjectCard from "../components/ProjectCard"
+import FullHeightSection from "../components/LayoutComponents/FullHeightSection"
 
 function Projects() 
 {
@@ -77,7 +78,7 @@ function Projects()
     ] 
 
     return <>
-        <section id="projects" className="pt-20">
+        <FullHeightSection id="projects" className="pt-20">
             <h1 className="text-5xl font-bold uppercase">Projects</h1>
             { repos.length > 0 && <>
                 <h3 className="text-primary text-3xl font-bold uppercase mt-10"><i className="fa fa-chevron-right"></i> From my GitHub's pinned repositories</h3>
@@ -97,7 +98,7 @@ function Projects()
                     projects.map<ReactNode>((proj: ProjectDetails, idx: number) => <ProjectCard key={idx} project_info={proj}/>)
                 }
             </div>
-        </section>
+        </FullHeightSection>
     </>
 }
 
