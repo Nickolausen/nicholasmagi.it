@@ -18,7 +18,7 @@ function HeroSection() {
         id="home"
         className="py-32 xl:py-0 grid xl:grid-rows-1 grid-cols-1 xl:grid-cols-4 items-center"
       >
-        <div className="lg:col-span-3 flex flex-col gap-3 text-primary">
+        <div className="lg:col-span-3 flex flex-col gap-3 text-primary xl:mt-20">
           <div className="mt-5 sm:mt-0 text-4xl">Hi! I'm</div>
           <h1 className="text-6xl lg:text-8xl text-primary text-nowrap">
             <small className="text-4xl">&lt;&gt;</small><span className="first-letter">N</span>icholas<br/>
@@ -29,38 +29,41 @@ function HeroSection() {
             <li className="w-fit"><code>:~#</code> <span className="relative">CS & Software Development<TextPill className="-right-14">My strong passion</TextPill></span></li>
             <li className="w-fit"><code>:~#</code> <span className="relative">S.O.T.A.<TextPill className="-right-32">IDK I needed a third item</TextPill></span> fan</li>
           </ul>
-          <div className="text-xl lg:text-2xl text-[--secondary-color] pb-10 mt-10">
+          <div className="text-xl lg:text-2xl text-[--secondary-color] mb-8">
             Computer Science Undergraduate @ University of Bologna, IT
           </div>
-          <div
-            className="w-fit"
-            data-tooltip-target="tooltip-cv"
-            data-tooltip-placement="bottom"
-          >
-            <a
-              className="exclude"
-              href={import.meta.env.BASE_URL + "CV-Nicholas-Magi.pdf"}
+          <div className="flex gap-3">
+            <div
+              className="w-fit"
+              data-tooltip-target="tooltip-cv"
+              data-tooltip-placement="bottom"
             >
-              <Button
-                fa_icon_id="fa-file"
-                id="tooltip-cv"
-                text="Check my resume"
-                isDisabled={!isCVLoaded}
-              />
-            </a>
-            {isCVLoaded ? (
-              <></>
-            ) : (
-              <div
-                id={"tooltip-cv"}
-                role="tooltip"
-                className="absolute z-5 invisible inline-block px-3 py-2 text-sm font-medium text-black bg-yellow-400 rounded-lg shadow-lg opacity-0 tooltip dark:bg-gray-700"
+              <a
+                className="exclude"
+                href={import.meta.env.BASE_URL + "CV-Nicholas-Magi.pdf"}
               >
-                <i className="fa fa-warning bg-transparent"></i> Not available
-                at the moment, check my LinkedIn!
-                <div className="tooltip-arrow" data-popper-arrow></div>
-              </div>
-            )}
+                <Button
+                  fa_icon_id="fa-file"
+                  id="tooltip-cv"
+                  text="Check my resume"
+                  isDisabled={!isCVLoaded}
+                />
+              </a>
+              {isCVLoaded ? (
+                <></>
+              ) : (
+                <div
+                  id={"tooltip-cv"}
+                  role="tooltip"
+                  className="absolute z-5 invisible inline-block px-3 py-2 text-sm font-medium text-black bg-yellow-400 rounded-lg shadow-lg opacity-0 tooltip dark:bg-gray-700"
+                >
+                  <i className="fa fa-warning bg-transparent"></i> Not available
+                  at the moment, check my LinkedIn!
+                  <div className="tooltip-arrow" data-popper-arrow></div>
+                </div>
+              )}
+            </div>
+            <p className="my-auto">or scroll down to find out more <i className="fa fa-arrow-down animate-bounce ms-2"></i></p>
           </div>
         </div>
         <div className="order-first pb-10 xl:pb-0 xl:order-last xl:pt-0 h-full flex flex-col justify-end xl:justify-center">    
