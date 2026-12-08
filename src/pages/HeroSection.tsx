@@ -55,13 +55,19 @@ function HeroSection() {
             )}
           </div>
         </div>
-        <div className="order-first xl:order-last xl:pt-0 h-full flex flex-col justify-end xl:justify-center">    
-          <img
-            className="mx-auto max-w-64 xl:w-full rounded-lg shadow-2xl"
-            src="https://github.com/nickolausen.png"
-            alt="Profile Picture"
-          />
-          <img className="mt-5 hidden  xl:inline-block" src="https://raw.githubusercontent.com/Nickolausen/Nickolausen/refs/heads/main/dist/contributions-snake/dark.svg"/>          
+        <div className="order-first pb-10 xl:pb-0 xl:order-last xl:pt-0 h-full flex flex-col justify-end xl:justify-center">    
+          <figure className="relative">
+            <img
+              className="mx-auto max-w-64 xl:w-full rounded-lg shadow-2xl"
+              src="https://github.com/nickolausen.png"
+              alt="Profile Picture"
+            />
+            <figcaption className="border-l-4 border-l-[--accent-color] absolute w-fit left-1/4 sm:left-1/3 md:left-1/2 xl:left-1/3 -bottom-10 xl:-bottom-20 text-xs lg:text-sm  bg-[--nav-bg] p-4 rounded-lg flex flex-col gap-2">
+              <blockquote cite="https://genius.com/Caparezza-curiosity-oltre-il-bagliore-lyrics">“La curiosità non è un istinto, è un dovere morale”
+              </blockquote>
+              <cite className="w-max">Caparezza - Curiosity (oltre il bagliore)</cite>
+            </figcaption>
+          </figure>
         </div>
       </FullHeightSection>
     </>
