@@ -178,7 +178,7 @@ function Education() {
         </article>
         <article
           className={
-            styles.grid_cell + " lg:col-span-2 row-span-1 p-6 bg-[--nav-bg]"
+            styles.grid_cell + " md:col-span-2 row-span-1 p-6 bg-[--nav-bg]"
           }
         >
           <div className="text-sm text-secondary">Issued on: 24/11/2026</div>
