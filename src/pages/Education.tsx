@@ -192,7 +192,7 @@ function Education() {
           </div>
           <div className="mt-1 text-xl">
             · Can teach:{" "}
-            <strong>Computer Science (Technical-Pratical Teacher)</strong> <br></br>
+            <strong>Computer Science (Technical-Practical Teacher)</strong> <br></br>
             <small className="text-secondary">c.d.c. B016 - Laboratorio di Scienze e Tecnologie Informatiche</small>
           </div>
           <div className="mt-5 text-xl accent-clr">
